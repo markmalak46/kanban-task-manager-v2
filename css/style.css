@@ -1,0 +1,241 @@
+.top-bar{
+  background: linear-gradient(90deg, var(--purple1), var(--purple2));
+  box-shadow: 0 8px 24px rgba(91,67,255,.25);
+}
+
+.addBtn{
+  width: 40px;
+  height: 40px;
+  background: rgba(255,255,255,.18);
+}
+
+.addBtn:hover{background: rgba(255,255,255,.24); }
+
+.footer{
+  background-color: #040d33;
+  color: #cbd5f5;
+  font-size: 15px;
+}
+
+.footer i{
+  color: #f65656; 
+}
+.colCard{
+  box-shadow: var(--shadow2);
+  min-height: 520px;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont,
+               'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+
+
+.badge.prog{ background: #fff7ed; }
+.badge.done{ background: #ecfdf3; }
+
+.title{
+  color: rgb(60, 60, 60);
+}
+.task{
+  font-size: 12px;
+  color: rgb(165, 165, 165);
+}
+
+.emptyState{
+  height: 300px;
+}
+
+.emptyIcon{
+  font-size: 40px;
+  color:#c7ced8;
+}
+
+.emptyTitle{
+  font-size: 16px;
+  color:#98a2b3;
+}
+
+.emptySub{
+  font-size: 14px;
+  color:#b3bcc9;
+}
+.taskCard{
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.105);
+  border: 1px solid #eef2f6;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.taskCard:hover .taskTools .iconBtn{
+  opacity: 1;
+}
+.card-number{
+  color:#98a2b3;
+  font-size: 10px;
+}
+.bullet{
+  width: 8px;
+  height: 8px;
+  background: #cbd5e1;
+}
+.bullet.prog{ background: #f59e0b; }
+.bullet.done{ background: #22c55e; }
+
+.taskTools .iconBtn{
+  background: transparent;
+  color: #afb2b7;
+  font-size: 13px;
+  opacity: 0;
+  transition: all 0.2s;
+}
+.taskTools .iconBtn:hover{
+  color:#98a2b3;
+}
+
+
+/* خلي badge بتاع الأعمدة زي ما هو (مربع) */
+.badge{
+  width: 42px;
+  height: 42px;
+  background:#f1f5f9;    /* مهم */
+  color: inherit;        /* مهم */
+}
+
+/* وخلي ال Priority badge مخصوص */
+.badge-priority{
+  padding: 5px 10px;
+  font-size: 10px;
+}
+
+
+.card-time{
+  color:#98a2b3;
+  font-size: 12px;
+}
+
+.divider{
+  height: 1px;
+  background: #eef2f6;
+}
+
+.pillBtn{
+  padding: 7px 12px;
+  font-size: 11px;
+}
+
+.pillStart{
+  background: oklch(0.962 0.059 95.617);
+  color: oklch(0.555 0.163 48.998);
+  transition: all 0.2s;
+}
+.pillBack{
+  background: oklch(91.13% 0.00215 14.541);
+  color: oklch(52.081% 0.00006 271.152);
+  transition: all 0.2s;
+}
+.pillBack:hover{
+  background: oklch(87.917% 0.0001 271.152);
+  scale: 1.1;
+}
+
+.pillStart:hover{
+  background: oklch(0.924 0.12 95.746);
+  scale: 1.1;
+}
+
+.pillComplete{
+  background: oklch(0.95 0.052 163.051);
+  color: oklch(0.508 0.118 165.612);
+  transition: all 0.2s;
+}
+.pillComplete:hover{
+  background-color: oklch(0.905 0.093 164.15);
+  scale: 1.1;
+}
+
+.priority.low{
+  background-color: #e7f0ff;
+  color: #2563eb;
+}
+
+.priority.medium{
+  background-color: #fff3e0;
+  color: #f59e0b;
+}
+
+.priority.high{
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.task-backdrop {
+    inset: 0;
+    background: rgba(16, 24, 40, .55);
+    z-index: 99;
+}
+
+.task-modal {
+    width: 550px;
+    box-shadow: 0 30px 80px rgba(16, 24, 40, .25);
+    overflow: hidden;
+}
+
+.custom-title {
+    color: rgb(45, 44, 46);
+}
+
+.custom-fsize {
+    font-size: 14px;
+}
+
+textarea {
+    resize: none;
+}
+
+.fs-12 {
+    font-size: 12px;
+}
+
+.add-btn {
+    border: 0;
+    background-color: oklch(0.511 0.262 276.966);
+}
+
+.add-btn:hover {
+    background-color: oklch(53.333% 0.27379 290.86);
+}
+:root{
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --text: #101828;
+  --muted: #667085;
+  --border: #eaecf0;
+
+  --purple1:#5b43ff;
+  --purple2:#9810fa;
+
+  --shadow2: 0 6px 18px rgba(16,24,40,.06);
+
+
+  --todo: #94a3b8;
+  --progress: #f59e0b;
+  --done: #22c55e;
+}
+*{
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont,
+               'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+body {
+    background: linear-gradient(to right bottom, oklch(0.968 0.007 247.896) 0%, oklch(0.984 0.003 247.858) 50%, oklab(0.962 0.000726771 -0.0179853 / 0.3) 100%);
+}
+
+/* Tailwind-like color helpers */
+.text-emerald-500 { color: #10b981; }
+.text-amber-500 { color: #f59e0b; }
+.text-slate-500 { color: #64748b; }
+.text-lg { font-size: 1.125rem; }
+
+
+/* FORCE hide any prototype that uses hidden */
+[hidden] { display: none !important; }
+
+/* extra safety for your modal */
+#modalProto[hidden] { display: none !important; }

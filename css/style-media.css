@@ -1,0 +1,181 @@
+/* @media screen and (min-width:640px) { */
+@media screen and (min-width:567px) {
+    .p-sm-container {
+        padding: 2.8125rem 1.4063rem;
+    }
+
+    .mx-sm-container {
+        margin-inline: 2.2813rem;
+    }
+
+    .py-custom {
+        padding-block: 2.8125rem;
+    }
+
+    .py-84 {
+        padding-block: 5.625rem;
+    }
+
+    .p-form {
+        padding: 0.6875rem 0.9375rem;
+    }
+
+    .p-custom {
+        padding-inline: 22.5008px;
+        padding-block: 15px;
+    }
+
+    /* * START NAV STYLE */
+    nav {
+        .btn-sign-custom {
+            padding-inline: 1.4063rem;
+            padding-block: 0.7188rem;
+        }
+    }
+
+    /* *START HOME SECTION */
+    #home {
+        padding-block: 112.5008px 60px;
+    }
+
+    /* *START GAMES SECTION */
+    .title-section {
+        margin-bottom: 2.8125rem;
+
+        P {
+            margin-bottom: 0.9375rem;
+        }
+    }
+
+    .slider-section {
+        .arrow {
+            width: 52px;
+            height: 52px;
+        }
+
+        .view-btn {
+            width: auto !important;
+        }
+
+        /* * START WHAT WE DO STYLE */
+        .we-do {
+            .games-cards {
+                .item {
+                    .icon {
+                        width: 2.8125rem;
+                        height: 2.8125rem;
+                    }
+                }
+            }
+        }
+
+        .sponsors {
+            .slider {
+                padding-block: 4.6875rem;
+            }
+        }
+
+        /* * START CONTACT STYLE */
+        #contact-us {
+            .contact-info {
+                padding: 1.875rem;
+
+                .icon {
+                    width: 3.75rem;
+                    height: 3.75rem;
+                }
+            }
+
+            .community {
+                .social {
+                    width: 2.8125rem;
+                    height: 2.8125rem;
+                }
+            }
+        }
+
+    }
+}
+
+@media screen and (min-width:768px) {
+    .py-custom {
+        padding-block: 4rem;
+    }
+
+    .py-84 {
+        padding-block: 6rem;
+    }
+
+    .p-form {
+        padding: 0.75rem 1rem;
+    }
+
+    .p-custom {
+        padding-inline: 1.5rem;
+        padding-block: 1rem;
+    }
+
+    /* * START NAV STYLE */
+
+    /* *START HOME SECTION */
+    #home {
+        padding-block: 7.5rem 4rem;
+    }
+
+    /* *START GAMES SECTION */
+    .title-section {
+        margin-bottom: 4rem;
+    }
+
+    .slider-section {
+
+        .arrow {
+            width: 3.5rem;
+            height: 3.5rem;
+        }
+    }
+
+    /* * START WHAT WE DO STYLE */
+    .we-do {
+        .games-cards {
+            .item {
+                .icon {
+                    width: 4rem;
+                    height: 4rem;
+                }
+            }
+        }
+    }
+
+    .sponsors {
+        .slider {
+            padding-block: 5rem;
+        }
+    }
+
+    /* * START CONTACT STYLE */
+    #contact-us {
+        .contact-info {
+            padding: 2rem;
+
+            .icon {
+                width: 4rem;
+                height: 4rem;
+            }
+        }
+
+        .community {
+            .social {
+                width: 3rem;
+                height: 3rem;
+            }
+        }
+    }
+
+}
+
+@media screen and (min-width:1024px) {}
+
+@media screen and (min-width:1280px) {}
+
+@media screen and (min-width:1536px) {}
